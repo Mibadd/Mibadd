@@ -1,110 +1,162 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=70A5FDFF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Muhammad+Ibad+%F0%9F%91%8B;Software+Engineer;Backend+%26+Cloud+Enthusiast;Building+scalable+systems" alt="Muhammad Ibad - Software Engineer and Cloud Enthusiast" />
-</h1>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mibadd&label=Profile%20Views&color=70a5fd&style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/Mibadd?tab=repositories&sort=stargazers">
-    <img src="https://img.shields.io/github/stars/Mibadd?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=1a1b27&color=e0af68" alt="Total GitHub stars" />
-  </a>
-  <a href="https://github.com/Mibadd?tab=followers">
-    <img src="https://img.shields.io/github/followers/Mibadd?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1a1b27&color=bf91f3" alt="GitHub followers" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=250&section=header&text=MUHAMMAD%20IBAD&fontSize=70&animation=fadeIn&fontColor=ffffff" alt="Muhammad Ibad" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Degree-B.Cs-70A5FD?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=1a1b27" alt="Degree: B.Cs" />
-  <img src="https://img.shields.io/badge/Location-Cimahi%2C%20ID-38BDAE?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=1a1b27" alt="Location: Cimahi, Indonesia" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=70A5FD&center=true&vCenter=true&width=500&lines=Software+Engineer;Backend+%26+Cloud+Enthusiast;Building+scalable+systems" alt="Software Engineer, Backend and Cloud Enthusiast" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Degree-B.Cs-70A5FD?style=flat-square&logo=googlescholar&logoColor=white" alt="Degree: B.Cs" />
+  <img src="https://img.shields.io/badge/Location-Cimahi%2C%20ID-38BDAE?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: Cimahi, Indonesia" />
   <a href="mailto:mhmmdibad22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mhmmdibad22%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b27" alt="Email: mhmmdibad22@gmail.com" />
+    <img src="https://img.shields.io/badge/Email-mhmmdibad22%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email: mhmmdibad22@gmail.com" />
   </a>
-  <a href="https://www.linkedin.com/in/muhammad-ibad-b47583410/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Ibad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27" alt="LinkedIn: Muhammad Ibad" />
+  <a href="https://www.linkedin.com/in/muhammad-ibad-b47583410/">
+    <img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Ibad-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn: Muhammad Ibad" />
   </a>
 </p>
 
-<div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="Coding animation" />
-</div>
-
----
-
-<h3 align="center">👨‍💻 About Me</h3>
 <p align="center">
-  🚀 <b>Software Engineer</b> focused on building <i>scalable</i> web applications.<br>
-  🎓 <b>B.Cs</b> graduate based in <b>Cimahi, Indonesia 🇮🇩</b><br>
-  🌱 Experienced with <b>Laravel &amp; React</b>, currently exploring <b>Cloud Native &amp; Microservices</b> (Docker/K8s).<br>
-  🎯 My goal: building systems that don't just work, but are efficient and maintainable.<br>
-  💬 Ask me about: <i>Backend Engineering, System Design, &amp; Cloud Architecture.</i><br>
-  📫 Reach me at <a href="mailto:mhmmdibad22@gmail.com"><b>mhmmdibad22@gmail.com</b></a>
-</p>
-
-```yaml
-engineer:
-  name: Muhammad Ibad
-  role: Software Engineer
-  degree: B.Cs
-  location: Cimahi, Indonesia
-  focus: [Backend Engineering, System Design, Cloud Native]
-  daily_stack: [Laravel, React, Node.js, MySQL]
-  learning: [Docker, Kubernetes, Microservices]
-  open_to: [Collaboration, Long-term Projects, Freelance]
-```
-
----
-
-<h3 align="center">🧰 Tools &amp; Technologies</h3>
-<p align="center">
-  <b>Frontend</b><br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,typescript,react,tailwind,bootstrap" alt="Frontend Technologies: HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, Bootstrap" />
-</p>
-<p align="center">
-  <b>Backend &amp; Languages</b><br>
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,java,c,mysql" alt="Backend and Languages: PHP, Laravel, Node.js, Java, C, MySQL" />
-</p>
-<p align="center">
-  <b>Cloud, DevOps &amp; Tools</b><br>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,vscode" alt="Cloud, DevOps, and Tools: Docker, Kubernetes, Git, GitHub, VS Code" />
+  <img src="https://komarev.com/ghpvc/?username=Mibadd&color=70a5fd&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/Mibadd?tab=followers">
+    <img src="https://img.shields.io/github/followers/Mibadd?label=Followers&style=flat-square&color=bf91f3" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/Mibadd?tab=repositories&sort=stargazers">
+    <img src="https://img.shields.io/github/stars/Mibadd?label=Stars&style=flat-square&color=e0af68" alt="Total GitHub stars" />
+  </a>
 </p>
 
 ---
 
-<h3 align="center">⚙️ GitHub Analytics</h3>
+## About Me
+
+Software Engineer based in Cimahi, Indonesia, focused on building scalable web applications. Experienced with Laravel and React, and currently exploring cloud native and microservices. My goal is to build systems that don't just work, but are efficient and maintainable.
+
+- **Ask Me About:** Backend engineering, system design, and cloud architecture.
+- **Currently Learning:** Docker, Kubernetes, and microservices.
+- **Open To:** Professional collaboration, long-term projects, and freelance work.
+
+---
+
+## Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" /> |
+| **Frontend** | <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS" /> |
+| **Styling & UI** | <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" /> |
+| **Backend & Database** | <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /> |
+| **DevOps & Tooling** | <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code" /> |
+
+---
+
+## Technical Domain Focus
+
+| Domain | Status | Details |
+| :--- | :--- | :--- |
+| **Web Development** | Daily stack | Laravel, React, Node.js, MySQL |
+| **Backend & System Design** | Main focus | Scalable, efficient, and maintainable systems |
+| **Cloud Native** | Learning | Docker, Kubernetes, microservices |
+
+---
+
+## Featured Projects
+
+<details>
+<summary><b>🛍️ LOKA: Multi-Vendor Fashion Marketplace</b></summary>
+<br>
+
+A marketplace where buyers shop from many stores in one cart and pay once, with the payment split into one order per store.
+
+### Project Overview
+| Aspect | Details |
+| :--- | :--- |
+| **Stack** | Next.js 15, TypeScript, PostgreSQL, Prisma, Tailwind CSS |
+| **Payment** | Midtrans Snap (Sandbox) with signed, idempotent webhooks |
+| **Testing** | Unit and integration tests with Vitest |
+| **Repository** | [Mibadd/loka-ecommerce](https://github.com/Mibadd/loka-ecommerce) |
+
+### How It Works
+Checkout locks stock at row level and recalculates every price on the server. Unpaid orders expire after 24 hours and their stock is returned. Sellers manage products, orders, and balances in a Seller Center, where funds stay in escrow until the order is completed.
+</details>
+
+<details>
+<summary><b>📱 SubTrack: Subscription & Bill Tracker</b></summary>
+<br>
+
+A mobile app for recording subscriptions and recurring bills, viewing monthly and yearly totals, and getting reminders before they are due.
+
+### Project Overview
+| Aspect | Details |
+| :--- | :--- |
+| **Stack** | React Native, Expo, TypeScript, Supabase, TanStack Query |
+| **Platform** | Android and iOS |
+| **Security** | Supabase Auth with Row Level Security |
+| **Testing** | Unit tests with Jest |
+| **Repository** | [Mibadd/subtrack](https://github.com/Mibadd/subtrack) |
+
+### How It Works
+Marking a bill as paid runs as a single database transaction that records the payment and moves the due date forward. Reminders are scheduled locally on the device, and cached data stays readable without a connection.
+</details>
+
+<details>
+<summary><b>🎓 BelajarPas: Learning Style Quiz</b></summary>
+<br>
+
+A small web app with a landing page and an 8-question quiz that gives each user a learning profile and three practical tips.
+
+### Project Overview
+| Aspect | Details |
+| :--- | :--- |
+| **Stack** | Next.js 16, TypeScript, Tailwind CSS |
+| **Storage** | Browser `localStorage`, with no login or database |
+| **Live Demo** | [belajarpas-black.vercel.app](https://belajarpas-black.vercel.app) |
+| **Repository** | [Mibadd/belajarpas](https://github.com/Mibadd/belajarpas) |
+
+### How It Works
+Questions appear one per screen on a mobile-first layout. Progress and results are saved on the device, so they survive a page refresh.
+</details>
+
+---
+
+## GitHub Analytics
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mibadd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats (including total stars earned)" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=Mibadd&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mibadd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mibadd&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" height="180" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mibadd&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+  <img src="https://streak-stats.demolab.com/?user=Mibadd&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
 
-<h3 align="center">📈 Contribution History</h3>
+## Contribution Activity
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mibadd&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mibadd&theme=tokyonight" alt="Contributions in the last year" />
 </p>
 
 ---
 
-<h3 align="center">🐍 Continuous Contribution</h3>
+## Contribution Snake
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mibadd/Mibadd/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mibadd/Mibadd/output/snake.svg" />
-    <img src="https://raw.githubusercontent.com/Mibadd/Mibadd/output/snake.svg" alt="GitHub Contribution Snake Animation" />
+    <img src="https://raw.githubusercontent.com/Mibadd/Mibadd/output/snake.svg" alt="GitHub contribution snake animation" />
   </picture>
 </p>
 
 ---
 
-<p align="center">
-  <strong>
-    Open to professional collaboration, long-term projects, and impactful engineering work.
-  </strong><br>
-  <sub>📍 Cimahi, Indonesia · 🎓 B.Cs · 📫 <a href="mailto:mhmmdibad22@gmail.com">mhmmdibad22@gmail.com</a></sub>
-</p>
+## Current Focus
 
-<p align="center">
-  ⭐ If you like my work, consider giving my repositories a star!
-</p>
+```yaml
+Learning: ["Docker", "Kubernetes", "Microservices"]
+Building: ["Scalable web applications"]
+Exploring: ["Cloud native architecture", "System design"]
+OpenTo: ["Collaboration", "Long-term projects", "Freelance"]
+```
