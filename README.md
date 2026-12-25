@@ -29,7 +29,7 @@
 
 ---
 
-## About Me
+## About 
 
 Fullstack Developer based in Cimahi, Indonesia, building web and mobile applications from the interface to the database. I work with React and Next.js on the frontend, and Laravel and Node.js on the backend. My goal is to build products that don't just work, but are efficient and maintainable.
 
