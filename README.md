@@ -105,21 +105,22 @@ Marking a bill as paid runs as a single database transaction that records the pa
 </details>
 
 <details>
-<summary><b>🎓 BelajarPas: Learning Style Quiz</b></summary>
+<summary><b>📋 Trackline: Team Project & Issue Tracker</b></summary>
 <br>
 
-A small web app with a landing page and an 8-question quiz that gives each user a learning profile and three practical tips.
+A project and issue tracker for teams, with a drag-and-drop Kanban board, a filterable list view, and role-based access across multiple workspaces.
 
 ### Project Overview
 | Aspect | Details |
 | :--- | :--- |
-| **Stack** | Next.js 16, TypeScript, Tailwind CSS |
-| **Storage** | Browser `localStorage`, with no login or database |
-| **Live Demo** | [belajarpas-black.vercel.app](https://belajarpas-black.vercel.app) |
-| **Repository** | [Mibadd/belajarpas](https://github.com/Mibadd/belajarpas) |
+| **Stack** | Next.js 16, TypeScript, PostgreSQL, Prisma 7, Zod, Tailwind CSS |
+| **Access Control** | JWT sessions with `OWNER` / `ADMIN` / `MEMBER` roles per workspace |
+| **Testing** | Unit (Vitest), API (Supertest), and end-to-end (Playwright) tests in GitHub Actions CI |
+| **Deployment** | Vercel and Supabase, plus an Android app (Trusted Web Activity) |
+| **Live Demo** | [trackline-gamma.vercel.app](https://trackline-gamma.vercel.app) (one-click demo login) |
 
 ### How It Works
-Questions appear one per screen on a mobile-first layout. Progress and results are saved on the device, so they survive a page refresh.
+Issue numbers like `WEB-12` come from an atomic counter, so parallel requests never get the same number. Every change is written to the activity log in the same database transaction as the change itself. Kanban cards use floating-point ordering that rebalances itself when the gaps get too small.
 </details>
 
 ---
